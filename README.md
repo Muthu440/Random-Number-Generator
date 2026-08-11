@@ -1,16 +1,32 @@
-# React + Vite
+🚀 **Random number generator – React + Vite**
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Excited to share my latest frontend project built using **React.js and Vite**! ⚛️⚡
 
-Currently, two official plugins are available:
+This project helped me strengthen my understanding of modern frontend development and React component-based architecture.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### 🛠️ Technologies Used
 
-## React Compiler
+• React.js
+• Vite
+• JavaScript
+• HTML5
+• CSS3
+• Git & GitHub
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### ✨ What I Practiced
 
-## Expanding the ESLint configuration
+✅ Creating reusable React components
+✅ Building responsive layouts
+✅ Working with JSX
+✅ Managing assets and project structure
+✅ Using Vite for a fast development workflow
+✅ Hosting and managing projects with GitHub
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+This project is another step forward in my journey toward becoming a **Java Full Stack Developer**. 💻🚀
+
+🔗 **GitHub:** [Add your GitHub repository link]
+🌐 **Live Demo:** [Add your deployed website link]
+
+Always learning, building, and improving! 📚🔥
+
+#ReactJS #Vite #JavaScript #FrontendDevelopment #WebDevelopment #HTML #CSS #GitHub #Git #FullStackDevelopment #LearningToCode #100DaysOfCode
